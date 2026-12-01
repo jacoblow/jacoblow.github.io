@@ -1,13 +1,52 @@
 <!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Jacob Low | About Me</title>
-</head>
-<body>
-  <h1>Jacob Low</h1>
-  <p>
-     I’m interested in how people use technology and how data can help build better products.</p>
-</body>
-</html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Jacob Low’s portfolio. Selected work in product, data science, and public service.">
+<title>Jacob Low — Selected work</title>
+<style>
+:root{color-scheme:light;--paper:#faf9f5;--ink:#292c28;--muted:#585e55;--accent:#325642;--rule:#d7dace}
+*{box-sizing:border-box}
+html{background:var(--paper);color:var(--ink)}
+body{max-width:760px;margin:auto;padding:0 32px;font:17px/1.65 'DM Sans',system-ui,sans-serif}
+header,footer,summary{display:flex;align-items:center;justify-content:space-between;gap:16px}
+header,footer{padding:20px 0;font-size:14px}
+header{border-bottom:1px solid var(--rule)}
+a{color:var(--accent);text-underline-offset:4px}
+a:hover,summary:hover .title{text-decoration:underline}
+:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.brand{font:italic bold 28px Georgia,serif;color:var(--accent);text-decoration:none}
+nav{display:flex;gap:22px}
+nav a{text-decoration:none}
+.hero{padding:64px 0 48px;max-width:620px}
+h1,h2,.title{font-family:'Instrument Serif',Georgia,serif;font-weight:400}
+h1{font-size:clamp(54px,9vw,84px);line-height:1.04;letter-spacing:-.06em;margin:0 0 24px}
+p{margin:0 0 14px}
+.hero p{max-width:550px;font-size:19px}
+h2{font-size:30px;letter-spacing:-.035em;margin:0 0 12px}
+details{border-top:1px solid var(--rule)}
+summary{cursor:pointer;list-style:none;padding:18px 0}
+summary::-webkit-details-marker{display:none}
+.title{font-size:25px;line-height:1.2;letter-spacing:-.025em}
+.caption{display:block;color:var(--muted);font-size:14px;margin-top:4px}
+summary:after{content:'+';color:var(--accent);font:25px Georgia,serif}
+details[open]>summary:after{content:'−'}
+.story{max-width:600px;padding:0 18px 14px 0}
+footer{border-top:1px solid var(--rule);color:var(--muted);margin-bottom:18px}
+@media(max-width:500px){body{padding:0 21px}.hero{padding:44px 0 34px}.hero p{font-size:17px}nav{gap:15px}}
+</style></head><body>
+<header><a class="brand" href="#intro" aria-label="Jacob Low, introduction">jl.</a><nav aria-label="Main"><a href="#work">Work</a><a href="https://github.com/jacoblow">GitHub ↗</a></nav></header>
+<main><section class="hero" id="intro"><h1>Hi, I’m Jacob.</h1>
+<p>I study statistics and data science at UC Santa Barbara, with a minor in applied psychology. I’m interested in how people make decisions and what happens when we build software to help.</p>
+<p>Recently, that’s taken me from a grant committee in Germany to researchers setting up their first experiments in virtual reality.</p></section>
+<section id="work"><h2>Selected work</h2>
+<details><summary><span><span class="title">Care Collective Fund</span><span class="caption">Helping a committee review 650 grant applications</span></span></summary>
+<div class="story"><p>Ten organizations would each receive €10,000. My job was to give the committee a manageable way to compare applications and decide who received funding.</p>
+<p>I built the application pipeline in Python and Supabase and tested rankings from Gemini and Claude against committee feedback. Before running all 650 submissions, I used a 20-application pilot to check whether reviewers agreed with the results.</p>
+<p>The committee used the website I built to review finalists and make its selections within four days of applications closing.</p></div></details>
+<details><summary><span><span class="title">WorldViz VR</span><span class="caption">Learning from the questions researchers kept asking</span></span></summary>
+<div class="story"><p>While testing VR research software, I also worked on support. The questions researchers asked while setting up an experiment helped me see which parts of onboarding needed a clearer example.</p>
+<p>I organized support tickets, tested headset setups, and wrote tutorials that walked researchers through their first experiments. The onboarding pilot reduced troubleshooting by 30%.</p></div></details>
+<details><summary><span><span class="title">Classifying claims with text</span><span class="caption">Testing whether headings help a classifier</span></span></summary>
+<div class="story"><p>My team compared two versions of a text classifier. One read only the paragraphs on a page. The other also saw the headings. We used the same train/test split so we could compare them on the same examples.</p>
+<p>The paragraph-only model reached 77.4% accuracy on the held-out test set. Adding headings brought it to 76.0%. For this dataset, I’d keep the simpler input.</p></div></details>
+</section></main><footer><span>Jacob Low</span><span>Santa Barbara, CA</span></footer></body></html>
